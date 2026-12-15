@@ -83,25 +83,34 @@ color: var(--text-primary);
 
 /* Hero section */
 .hero {
-
+display: flex;
+flex-direction: column;
+gap: 16px;
+padding: 80px 0 48px;
 }
 
 /* Introduction label */
 .hero-label {
-
+font-size: 13px;
+color: var(--signal-blue);
 }
 
 /* Main heading */
 .hero h1 {
-
+font-size: 48px;
+color: var(--text-primary);
 }
 
 /* Subtitle */
 .hero-subtitle {
-
+font-size: 20px;
+color: #525252;
 }
 
 /* Introduction paragraph */
 .hero-description {
-
+font-size: 16px;
+line-height: 1.6;
+max-width: 600px;
+color: var(--text-secondary);
 }
