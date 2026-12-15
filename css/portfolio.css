@@ -114,3 +114,56 @@ line-height: 1.6;
 max-width: 600px;
 color: var(--text-secondary);
 }
+
+/* Breadboard navigation section */
+.breadboard {
+background-color: var(--breadboard);
+background-image: radial-gradient(
+    circle,
+    rgba(192,195,186,1) 1.25px,
+    transparent 1.75px
+);
+background-size: 16px 16px;
+min-height: 135px;
+border-radius: 4px;
+padding: 6px;
+}
+
+/* Power rail container */
+.power-rails {
+display: flex;
+flex-direction: column;
+gap: 2px;
+}
+
+/* Individual power rail */
+.rail {
+display: flex;
+align-items: center;
+gap: 8px;
+}
+
+/* Positive rail */
+.positive {
+color: var(--signal-red);
+}
+
+/* Negative rail */
+.negative {
+color: var(--signal-blue);
+}
+
+/* Polarity symbols */
+.polarity {
+font-size: 14px;
+width: 10px;
+text-align: center;
+flex-shrink: 0;
+}
+
+/* Horizontal rail line */
+.rail-line {
+flex: 1;
+height: 1.5px;
+background-color: currentColor;
+}
