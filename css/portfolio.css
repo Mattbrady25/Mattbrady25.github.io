@@ -167,3 +167,25 @@ flex: 1;
 height: 1.5px;
 background-color: currentColor;
 }
+
+.signal-wires {
+    display: block;
+    width: 100%;
+    max-width: 720px;
+    margin: 12px auto 0;
+}
+
+.wire-red {
+    stroke: var(--signal-red);
+}
+
+.wire-blue {
+    stroke: var(--signal-blue);
+}
+
+.wire-red, .wire-blue {
+    stroke-width: 1.8;
+    fill:none;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+}
