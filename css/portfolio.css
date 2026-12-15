@@ -20,6 +20,7 @@ main {
     --signal-blue: #487FBA;
     --content-width: 1000px;
     --content-padding: 32px;
+    --wire-width: 720px;
 }
 
 /* Global styles */
@@ -124,6 +125,7 @@ background-image: radial-gradient(
     transparent 1.75px
 );
 background-size: 16px 16px;
+background-repeat: space;
 min-height: 135px;
 border-radius: 4px;
 padding: 6px;
@@ -171,7 +173,7 @@ background-color: currentColor;
 .signal-wires {
     display: block;
     width: 100%;
-    max-width: 720px;
+    max-width: var(--wire-width);
     margin: 12px auto 0;
 }
 
@@ -188,4 +190,48 @@ background-color: currentColor;
     fill:none;
     stroke-linecap: round;
     stroke-linejoin: round;
+    transition: stroke-width 0.2s ease;
+}
+
+.wire-hitbox {
+    fill: none;
+    stroke: transparent;
+    stroke-width:  11;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+    pointer-events: stroke;
+}
+
+.wire-link {
+    cursor:pointer;
+}
+
+.wire-link:hover .wire-red,
+.wire-link:hover .wire-blue,
+.wire-link:focus-visible .wire-red,
+.wire-link:focus-visible .wire-blue
+{
+    stroke-width: 3;
+}
+
+.wire-labels {
+display: flex;
+justify-content:flex-end;
+font-size: 12px;
+max-width: var(--wire-width);
+margin: 0 auto;
+padding-bottom: 6px;
+gap: 44px;
+}
+
+.experience-label {
+color: #B7453E;
+}
+
+.projects-label {
+color: #376CAA;
+}
+
+.wire-labels a:hover {
+    text-decoration: underline;
 }
