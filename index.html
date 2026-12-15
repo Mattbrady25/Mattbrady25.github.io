@@ -1,79 +1,66 @@
 <!DOCTYPE html>
-<html lang = "en">
+<html lang="en">
     <head>
         <meta charset="UTF-8">
         <meta name="viewport" content="width=device-width, initial-scale=1.0">
-        <!--Embed Code for new font from google fonts-->
-        <link rel="preconnect" href="https://fonts.googleapis.com">
-        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-        <link href="https://fonts.googleapis.com/css2?family=Roboto+Mono:ital,wght@0,100..700;1,100..700&display=swap" rel="stylesheet">
-        <!--linking for css and js-->
-        <link rel = "stylesheet" href = "css/style.css">
-       
-        <title>Matt's Personal Website</title>
+
+        <title>Matthew Brady | Personal Website</title>
+
+        <link rel="stylesheet" href="css/portfolio.css">
     </head>
+
     <body>
-        <!-- Side Navigation Bar-->
-        <nav>
-            <ul class="sidebar">
-                <!--Pages in nav bar with links-->
-                <li onclick=hideSidebar()><a href="#"><svg xmlns="http://www.w3.org/2000/svg" height="26px" viewBox="0 -960 960 960" width="26px" fill="#1f1f1f"><path d="m256-200-56-56 224-224-224-224 56-56 224 224 224-224 56 56-224 224 224 224-56 56-224-224-224 224Z"/></svg></a></li>
-                <li><a href="index.html">Matthew Brady</a></li>
-                <li><a href="about.html">About Me</a></li>
-                <li><a href="projects.html">My Projects</a></li>
-                <!--opens new tab instead of using same tab with target blank, alt for if icon does not load or person using a screen reader-->
-                <li><a href="https://github.com/Mattbrady2325" target = "_blank">
-                    <img src="images\gitlogo.png" alt="GitHub Logo" class="github-icon">
-                    </a>
-                </li>
-            </ul>
-            <ul>
-                <!--Pages in nav bar with links-->
-                <li><a href="index.html">Matthew Brady</a></li>
-                <!--opens new tab instead of using same tab with target blank-->
-                <li class = hideOnMobile><a href="https://github.com/Mattbrady2325" target = "_blank">
-                    <img src="images\gitlogo.png" alt="GitHub Logo" class="github-icon">
-                    </a>
-                </li>
-                <li class = hideOnMobile><a href="about.html">About Me</a></li>
-                <li class = hideOnMobile><a href="projects.html">My Projects</a></li>
-                <li class="menu-button" onclick=showSidebar()><a href="#"><svg xmlns="http://www.w3.org/2000/svg" height="26px" viewBox="0 -960 960 960" width="26px" fill="#1f1f1f"><path d="M120-240v-80h720v80H120Zm0-200v-80h720v80H120Zm0-200v-80h720v80H120Z"/></svg></a></li>
-            </ul>
-        </nav>
-        <!--Home page text and picture-->
-        <div class="container1">
-            <div class="text-section">
-                <div class="static">HI, MY NAME IS MATTHEW BRADY</div>
-                <div class="list">
-                    <p class="static">AND I LOVE TO BUILD</p>
-                        <ul class="dynamic">
-                            <li><span>CREATIVE</span></li>
-                            <li><span>FUN</span></li>
-                            <li><span>EXCITING</span></li>
-                        </ul>
-                        <div class="static1">WEBSITES</div>
-                </div>
-                <p class="work">Let's get building!</p>
-            </div>
-        </div>
-        <!--Container for profile picture on home page-->
-        <div class = "pic-container">
-            <img class = "profilepic" src="images/profilepicture.jpg" alt="Matthew Brady">
-        </div>
-        <!--Footer-->
-        <section class="footer">
-            <div class="socials">
-                <a href="https://github.com/Mattbrady2325" target="_blank"><img class = "github-footer-logo" src="images\GitHub-Bubble-Logo.png" alt="GitHub"></a>
-                <a href="https://www.linkedin.com/in/matthew-brady-" target="_blank"><img class = "LinkedIn-footer-logo" src="images\LinkedIn-Bubble-Logo.png" alt="LinkedIn"></a>
-            </div>
 
-            <ul class="footer-list">
-                <li>
-                    <a href="">Contact Me</a>
-                </li>
-            </ul>
-        </section>
+        <header>
+            <nav class="navbar">
+                <a href="#home" class="logo">MB.</a>
 
-         <script src="js/script.js"></script>
+                <ul class="nav-links">
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#experience">Experience</a></li>
+                    <li><a href="#projects">Projects</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#resume">Resume</a></li>
+                </ul>
+            </nav>
+        </header>
+
+        <main>
+
+            <section id="home" class="hero">
+
+                <p class="hero-label">HELLO, WORLD.</p>
+
+                <h1>Matthew Brady.</h1>
+
+                 <p class="hero-subtitle">
+                    Computer Science &amp; Embedded Systems.
+                </p>
+
+                <p class="hero-description">
+                    I enjoy building things, solving problems,
+                    and understanding how software interacts
+                    with the physical world.
+                </p>
+
+            </section>
+
+            <section id="wire-navigation" aria-label="Wire navigation">
+            </section>
+
+            <section id="experience">
+            </section>
+
+            <section id="projects">
+            </section>
+
+            <section id="about">
+            </section>
+
+            <section id="resume">
+            </section>
+
+        </main>
+
     </body>
 </html>

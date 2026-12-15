@@ -1,0 +1,107 @@
+/* Global reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+main {
+    max-width: var(--content-width);
+    margin: 0 auto;
+    padding: 0 var(--content-padding);
+}
+/* Design variables */
+:root {
+    --background: #FAFAF7;
+    --text-primary: #252525;
+    --text-secondary: #727272;
+    --border: #DFDFD9;
+    --breadboard: #F6F5EF;
+    --signal-red: #D8574F;
+    --signal-blue: #487FBA;
+    --content-width: 1000px;
+    --content-padding: 32px;
+}
+
+/* Global styles */
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    min-height: 100vh;
+    background-color: var(--background);
+    color: var(--text-primary);
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+a {
+    color: inherit;
+    text-decoration: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+    html {
+        scroll-behavior: auto;
+    }
+}
+
+/* Navigation bar */
+.navbar {
+display: flex;
+align-items: center;
+max-width: var(--content-width);
+justify-content: space-between;
+margin: 0 auto;
+padding: 24px var(--content-padding);
+border-bottom: 1px solid var(--border);
+}
+
+/* Website logo */
+.logo {
+font-size: 19px;
+font-weight: bold;
+}
+
+/* Navigation links container */
+.nav-links {
+display: flex;
+list-style: none;
+gap: 24px;
+}
+
+/* Individual navigation links */
+.nav-links a {
+color: var(--text-secondary);
+font-size: 14px;
+ transition: color 0.2s ease;
+}
+
+/* Navigation hover effect */
+.nav-links a:hover {
+color: var(--text-primary);
+}
+
+/* Hero section */
+.hero {
+
+}
+
+/* Introduction label */
+.hero-label {
+
+}
+
+/* Main heading */
+.hero h1 {
+
+}
+
+/* Subtitle */
+.hero-subtitle {
+
+}
+
+/* Introduction paragraph */
+.hero-description {
+
+}
