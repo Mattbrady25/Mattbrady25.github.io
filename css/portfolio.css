@@ -257,3 +257,99 @@ stroke-width: 1.6px;
 .social-links a:focus-visible {
 color: var(--signal-blue);
 }
+
+/* Shared content section */
+.content-section {
+    padding: 48px 0;
+    border-bottom: 1px solid var(--border);
+    
+}
+
+/* Numbered section label */
+.section-label {
+    font-size: 12px;
+    margin-bottom: 8px;
+}
+
+/* Section heading */
+.section-title {
+    font-size: 30px;
+    font-weight: 600;
+    color: var(--text-primary);
+    margin-bottom: 24px;
+}
+
+/* Individual experience */
+.experience-item {
+display: flex;
+flex-direction: column;
+gap: 16px;
+}
+
+/* Company and employment dates */
+.experience-header {
+display: flex;
+justify-content: space-between;
+align-items: flex-start;
+}
+
+/* Company name */
+.experience-role {
+    display: flex;
+    flex-direction: column;
+    gap:12px;
+}
+/* Company information container */
+.experience-role h3 {
+    font-size: 20px;
+    font-weight: 600;
+    color: var(--text-primary);
+}
+
+/* Job title */
+.experience-position {
+    font-size: 15px;
+    font-weight: 500;
+    color: #525252;
+}
+
+/* Team name */
+.experience-team {
+font-size: 13px;
+font-weight: 400;
+color: var(--text-secondary);
+}
+/* Employment dates */
+.experience-date {
+font-size: 13px;
+font-weight:400;
+color: var(--text-secondary);
+}
+
+/* Experience description */
+.experience-description {
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 1.6;
+    max-width: 750px;
+    color: var(--text-secondary);
+}
+
+/* Technology list */
+.tech-stack {
+display: flex;
+justify-content: flex-start;
+list-style: none;
+gap: 8px;
+flex-wrap: wrap;
+}
+
+/* Individual technology tags */
+.tech-stack li {
+    font-size: 12px;
+    padding: 5px 10px;
+    border: 1px solid var(--border);
+    border-radius: 3px;
+    color: var(--text-secondary);
+
+}
