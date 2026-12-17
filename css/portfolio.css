@@ -78,7 +78,8 @@ font-size: 14px;
 }
 
 /* Navigation hover effect */
-.nav-links a:hover {
+.nav-links a:hover,
+.nav-links a.is-active {
 color: var(--text-primary);
 }
 
@@ -209,7 +210,9 @@ background-color: currentColor;
 .wire-link:hover .wire-red,
 .wire-link:hover .wire-blue,
 .wire-link:focus-visible .wire-red,
-.wire-link:focus-visible .wire-blue
+.wire-link:focus-visible .wire-blue,
+.wire-link.is-active .wire-red,
+.wire-link.is-active .wire-blue
 {
     stroke-width: 3;
 }
@@ -232,7 +235,8 @@ color: #B7453E;
 color: #376CAA;
 }
 
-.wire-labels a:hover {
+.wire-labels a:hover,
+.wire-labels a.is-active {
     text-decoration: underline;
 }
 
@@ -352,4 +356,45 @@ flex-wrap: wrap;
     border-radius: 3px;
     color: var(--text-secondary);
 
+}
+
+/* Idle content placeholder */
+#content-placeholder {
+display:flex;
+flex-direction: column;
+justify-content: center;
+align-items: center;
+padding: 48px 0;
+min-height: 180px;
+border-bottom: 1px solid var(--border);
+
+gap:12px;
+}
+
+/* Idle status label */
+.placeholder-label {
+display:flex;
+align-items: center;
+gap:8px;
+letter-spacing: 1px;
+font-family: monospace;
+font-size:12px;
+color: var(--text-secondary);
+}
+/* Connection status indicator */
+.status-indicator {
+    width:7px;
+    height:7px;
+    border: 1px solid var(--text-secondary);
+    border-radius: 50%;
+}
+
+/* Navigation instructions */
+.placeholder-description {
+font-size: 14px;
+color: var(--text-secondary);
+}
+
+[hidden] {
+    display: none !important;
 }

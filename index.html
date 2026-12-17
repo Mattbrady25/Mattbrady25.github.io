@@ -7,6 +7,7 @@
         <title>Matthew Brady | Personal Website</title>
 
         <link rel="stylesheet" href="css/portfolio.css">
+        <script src="js/portfolio.js" defer></script>
     </head>
 
     <body>
@@ -172,6 +173,19 @@
             </section>
 
 
+        <div id="dynamic-content">
+
+            <div id="content-placeholder" hidden>
+                <p class="placeholder-label">
+                    <span class="status-indicator" aria-hidden="true"></span>
+                    AWAITING INPUT
+                </p>
+
+                <p class="placeholder-description">
+                    Select a wire to explore my work
+                </p>
+            </div>
+
             <section id="experience" class="content-section">
 
                 <p class="section-label experience-label">
@@ -214,9 +228,14 @@
 
             </section>
 
-            <section id="projects">
-            </section>
+            <section id="projects" class="content-section">
+                <p class="section-label projects-label">
+                    02 / PERSONAL PROJECTS
+                </p>
 
+                <h2 class="section-title">Projects.</h2>
+            </section>
+        </div>
             <section id="about">
             </section>
 
