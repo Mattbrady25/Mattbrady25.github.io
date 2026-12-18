@@ -283,6 +283,7 @@ color: var(--signal-blue);
 .section-label {
     font-size: 12px;
     margin-bottom: 8px;
+    font-family: monospace;
 }
 
 /* Section heading */
