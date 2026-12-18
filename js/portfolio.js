@@ -41,11 +41,19 @@ navigationLinks.forEach(function(link) {
     link.addEventListener("click", function(event) {
 
 
-        const destination = link.getAttribute("href");
+        event.preventDefault();
 
+        const destination = link.getAttribute("href");
         const sectionName = destination.slice(1);
 
-        showSection(sectionName);
+
+        if(window.location.hash !== destination)
+        {
+            history.pushState(null,"",destination);
+        }
+
+         showSection(sectionName);
+
 
     });
 
@@ -61,5 +69,31 @@ homeLinks.forEach(function(link) {
     });
 
 });
+
+function restoreSectionFromURL(){
+
+    const requestedSection = window.location.hash.slice(1);
+
+    if(requestedSection === "experience" || requestedSection === "projects") {
+
+        showSection(requestedSection);
+    }
+    else{
+
+        showSection("idle");
+    }
+
+}
+
+window.addEventListener("popstate", function(){
+
+    restoreSectionFromURL();
+
+});
   
-showSection("idle");
+//Application initialization
+restoreSectionFromURL();
+
+
+document.getElementById("dynamic-content")
+    .classList.add("is-ready");

@@ -28,6 +28,11 @@ html {
     scroll-behavior: smooth;
 }
 
+/* Prevent uninitialized content from appearing */
+.js #dynamic-content:not(.is-ready) {
+    visibility: hidden;
+}
+
 body {
     min-height: 100vh;
     background-color: var(--background);
