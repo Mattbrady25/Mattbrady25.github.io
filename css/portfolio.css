@@ -26,11 +26,16 @@ main {
 /* Global styles */
 html {
     scroll-behavior: smooth;
+    scrollbar-gutter:stable;
 }
 
 /* Prevent uninitialized content from appearing */
 .js #dynamic-content:not(.is-ready) {
     visibility: hidden;
+}
+
+#dynamic-content > * {
+    animation:contentReveal 200ms ease-out;
 }
 
 body {
@@ -372,7 +377,6 @@ align-items: center;
 padding: 48px 0;
 min-height: 180px;
 border-bottom: 1px solid var(--border);
-
 gap:12px;
 }
 
@@ -400,6 +404,28 @@ font-size: 14px;
 color: var(--text-secondary);
 }
 
+@keyframes contentReveal {
+    from {
+        opacity: 0;
+        transform:translateY(6px);
+    }
+
+    to {
+        opacity:1;
+        transform:translateY(0);
+    }
+
+}
+
+@media (prefers-reduced-motion:reduce) {
+    #dynamic-content > * {
+        animation:none;
+    }
+}
+
+
+
 [hidden] {
     display: none !important;
 }
+
