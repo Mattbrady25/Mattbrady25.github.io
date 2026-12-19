@@ -519,6 +519,93 @@ color: var(--text-secondary);
     }
 }
 
+/* Mobile responsiveness */
+@media (max-width: 600px){
+
+    :root {
+        --content-padding:16px;
+
+    }
+
+    .navbar {
+        flex-direction:column;
+        align-items: flex-start;
+        gap: 12px;
+        padding: 16px var(--content-padding);
+    }
+
+    .nav-links {
+        flex-wrap: wrap;
+        gap: 8px;
+    }
+
+    .hero {
+        padding: 48px 0 32px;
+        gap: 12px;
+    }
+
+    .hero h1 {
+        font-size: clamp(36px, 9vw, 44px);
+    }
+
+    .hero-subtitle {
+        font-size: 18px;
+    }
+
+    /* Mobile breadboard */
+.breadboard {
+    min-height: 0;
+    padding: 8px;
+}
+
+/* Preserve visible wire thickness */
+.wire-red,
+.wire-blue {
+    vector-effect: non-scaling-stroke;
+}
+
+/* Mobile wire labels */
+.wire-labels {
+    justify-content: center;
+    gap: 16px;
+}
+
+.wire-labels a {
+    display: inline-flex;
+    align-items: center;
+    min-height: 44px;
+    padding: 0 12px;
+}
+
+/* Mobile experience and project headers */
+.experience-header,
+.project-header {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 8px;
+}
+
+/* Mobile experience role spacing */
+.experience-role {
+    gap: 8px;
+}
+
+/* Mobile content spacing */
+.content-section {
+    padding: 32px 0;
+}
+
+.section-title {
+    margin-bottom: 20px;
+}
+
+/* Mobile experience bullet spacing */
+.experience-description li + li {
+    margin-top: 8px;
+}
+
+}
+
 
 
 [hidden] {
