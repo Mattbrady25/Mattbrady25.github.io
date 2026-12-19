@@ -15,7 +15,11 @@ const navigationLinks = document.querySelectorAll(
 //Home element references
 const homeLinks = document.querySelectorAll(
     'a[href="#home"]'
-)
+);
+
+const staticLinks = document.querySelectorAll(
+    'a[href="#about"], a[href="#resume"]'
+);
 
 function showSection(sectionName) {
     activeSection = sectionName;
@@ -70,13 +74,54 @@ homeLinks.forEach(function(link) {
 
 });
 
+staticLinks.forEach(function(link) {
+
+    link.addEventListener("click", function(event) {
+
+        event.preventDefault();
+
+        const destination = link.getAttribute("href");
+
+        if(window.location.hash !== destination) {
+            history.pushState(
+                { activeSection: activeSection}, "", destination
+            );
+        }
+
+
+
+        document.querySelector(destination).scrollIntoView();
+
+    });
+
+
+});
+
 function restoreSectionFromURL(){
 
     const requestedSection = window.location.hash.slice(1);
 
-    if(requestedSection === "experience" || requestedSection === "projects") {
+    if(requestedSection === "experience" || 
+       requestedSection === "projects") {
 
         showSection(requestedSection);
+    }
+    else if(requestedSection === "about" ||
+            requestedSection === "resume")
+    {
+        const savedSection = history.state?.activeSection;
+
+        if(savedSection === "experience" ||
+           savedSection === "projects") {
+
+            showSection(savedSection);
+
+        }
+        else {
+            showSection("idle");
+        }
+
+
     }
     else{
 

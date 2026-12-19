@@ -403,7 +403,6 @@ a {
 
 }
 
-
 /* Technology list */
 .tech-stack {
 display: flex;
@@ -419,6 +418,19 @@ flex-wrap: wrap;
     padding: 5px 10px;
     border: 1px solid var(--border);
     border-radius: 3px;
+    color: var(--text-secondary);
+
+}
+
+/* About section biography */
+.about-content {
+    display: flex;
+    flex-direction: column;
+    gap:16px;
+    max-width: 750px;
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 1.6;
     color: var(--text-secondary);
 
 }
