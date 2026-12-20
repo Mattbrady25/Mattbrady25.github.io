@@ -5,6 +5,8 @@ const experience = document.getElementById("experience");
 const projects = document.getElementById("projects");
 const placeholder = document.getElementById("content-placeholder");
 
+const navigationAnnouncement = document.getElementById("navigation-announcement");
+
 // Current application state
 let activeSection =  "idle";
 
@@ -22,6 +24,9 @@ const staticLinks = document.querySelectorAll(
 );
 
 function showSection(sectionName) {
+
+    const sectionChanged = activeSection !== sectionName;
+
     activeSection = sectionName;
 
     experience.hidden = activeSection !== "experience";
@@ -36,6 +41,16 @@ function showSection(sectionName) {
         link.classList.toggle("is-active", activeSection === targetSection);
     
     });
+
+    if (sectionChanged) {
+    if (activeSection === "experience") {
+        navigationAnnouncement.textContent = "Experience section displayed.";
+    } else if (activeSection === "projects") {
+        navigationAnnouncement.textContent = "Projects section displayed.";
+    } else {
+        navigationAnnouncement.textContent = "Work selection cleared.";
+    }
+}
     
 }
 
