@@ -1,13 +1,17 @@
 
-#Third-Party Licenses
+# Third-Party Licenses
 
 ## Feather Icons
 
-Used for the GitHub, Email, and SVG icons.
+Used for the following inline SVG icons:
+
+- GitHub
+- LinkedIn
+- Email
 
 Source: https://github.com/feathericons/feather
 
-The MIT License (MIT)
+License: MIT
 
 Copyright (c) 2013-2023 Cole Bemis
 
